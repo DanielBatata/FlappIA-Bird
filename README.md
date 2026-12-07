@@ -12,8 +12,6 @@ para pastas organizadas e o `.rar`/a pasta extraida foram removidos do fluxo de 
 ## Requisitos
 
 - Windows com **MinGW/GCC** (32 bits, para ser compativel com as DLLs da PIG/SDL2).
-- O codigo nao usa mais `std::thread`, entao funciona com qualquer modelo de threads
-  (win32 ou posix).
 
 ## Como compilar e rodar
 
@@ -28,8 +26,6 @@ g++ src/main.cpp -o build/FlappIA.exe -std=gnu++11 ^
   -L"third_party/pig/lib" ^
   -lmingw32 -lSDL2main -lSDL2 -lSDL2_image -lSDL2_ttf
 ```
-
-Se preferir **VS Code**, use a tarefa "Build FlapBird AI" (Ctrl+Shift+B).
 
 **Para rodar:**
 
